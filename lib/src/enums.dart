@@ -89,7 +89,7 @@ final typeRtpTransceiverDirectionToString = <TransceiverDirection, String>{
   TransceiverDirection.SendOnly: 'sendonly',
   TransceiverDirection.RecvOnly: 'recvonly',
   TransceiverDirection.Inactive: 'inactive',
-  TransceiverDirection.Stopped: 'stopped,'
+  TransceiverDirection.Stopped: 'stopped',
 };
 
 RTCIceConnectionState iceConnectionStateForString(String? state) {
