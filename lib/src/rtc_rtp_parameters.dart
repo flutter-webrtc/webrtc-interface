@@ -71,7 +71,8 @@ class RTCRtpEncoding {
         maxFramerate: map['maxFramerate'],
         minBitrate: map['minBitrate'],
         numTemporalLayers: map['numTemporalLayers'],
-        scaleResolutionDownBy: map['scaleResolutionDownBy'],
+        scaleResolutionDownBy:
+            (map['scaleResolutionDownBy'] as num?)?.toDouble(),
         ssrc: map['ssrc'],
         scalabilityMode: map['scalabilityMode'],
         priority: rtcPriorityTypeForString(map['priority']) ?? RTCPriorityType.low,
